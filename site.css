@@ -28,3 +28,16 @@ dialog{background:rgba(44,44,46,.97);color:var(--ink);border:1px solid var(--lin
 @media(max-width:860px){.topbar{height:auto;padding-top:10px}.topbar nav{grid-row:2;height:48px;gap:3px}.navlink{height:38px}.grid{grid-template-columns:1fr}.hero{min-height:180px}.local{font-size:12px}}
 @media(max-width:620px){main,.topbar{width:calc(100% - 32px)}main{padding:18px 0 48px}.topbar nav{height:58px;margin-top:4px}.navlink{height:50px;padding:5px 1px;font-size:11px}.navlink svg{width:17px;height:17px}.hero{min-height:174px;padding:22px 20px}.hero h1{font-size:24px}.hero p{font-size:12px;margin:8px 0 20px}.hero:after{display:none}.panel{padding:16px;border-radius:14px}.chapter,.chead{grid-template-columns:minmax(0,1fr) 55px 40px;gap:6px}.chead span:nth-child(2){display:block}.chapter .row{font-size:13px}.chapter .link{font-size:12px}.home-summary .summary-line{height:36px}.bars{gap:13px}.docrow{gap:8px}.layer-head{padding:12px 14px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
+/* Phone touch targets, input zoom and safe areas */
+@media (max-width:620px){
+  main{padding-bottom:calc(48px + env(safe-area-inset-bottom,0px))}
+  .topbar{padding-top:calc(10px + env(safe-area-inset-top,0px))}
+  .btn,.ghost,.warn,.hero .btn,.hero .ghost{min-height:44px}
+  .navlink{min-height:48px}
+  .chapter .link{min-height:44px;min-width:44px}
+  .choice{min-height:48px}
+  .tabs button{min-height:40px}
+  .filters input,.filters select,.reading select,.docsearch input,.question textarea,.question input:not([type=checkbox]){font-size:16px}
+  dialog{max-height:calc(100dvh - 16px);max-width:calc(100vw - 16px)}
+  #inner{padding-bottom:calc(16px + env(safe-area-inset-bottom,0px))}
+}
